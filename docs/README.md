@@ -1,5 +1,5 @@
 
-<img src="docs/source/_static/SKATE.png" width="10%" /> &nbsp;&nbsp;&nbsp;&nbsp; 
+<img src="_static/SKATE.png" width="80%" /> &nbsp;&nbsp;&nbsp;&nbsp; 
 # SKATE User Guide
 
 <p>
