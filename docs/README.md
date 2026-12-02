@@ -1,5 +1,5 @@
 
-<img src="docs/source/_static/SKATE.png" width="10%" /> &nbsp;&nbsp;&nbsp;&nbsp; 
+<img src="source/images/SKATE.png" width="80%" /> &nbsp;&nbsp;&nbsp;&nbsp; 
 # SKATE User Guide
 
 <p>
@@ -12,6 +12,7 @@ Refer to INSTALL.md for instructions on installing sphinx and recommended packag
 
 
 <<< **TO BE UPDATED** >>>
+
 [View]() this document in readthedocs.
 
 <!--
