@@ -1,0 +1,1 @@
+seismogram-get-all-metadata --image 010170_0639_0023_06.png --output output_dir --scale 0.25
