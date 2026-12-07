@@ -1,7 +1,6 @@
 *.pyc
 out/*
 *.dat
-*.png
 node_modules
 **/.DS_Store
 .venv/
