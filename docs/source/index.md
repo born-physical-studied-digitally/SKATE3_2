@@ -1,6 +1,6 @@
 
 
-![some text](_static/SKATE.png)
+![some text](images/SKATE.png)
 
 # SKATE User Manual V1.0
 
