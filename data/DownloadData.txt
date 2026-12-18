@@ -1,0 +1,7 @@
+Download all images used to produce the output data in this folder from Zenodo:
+
+      https://doi.org/10.5281/zenodo.25399958
+
+See the Zenodo repository for more information on original download sources.
+
+
