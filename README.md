@@ -2,7 +2,7 @@
 
 SKATE (Seismogram Kit for Automatic Trace Exraction) is a software tool for the digitization of seismic traces from a high-resolution digital image of a legacy seismogram. SKATE vectorizes traces into GeoJSON segments which can be converted into a digital times series.
 
-SKATE3 updates the orignal SKATE software developed by Retriever Technology, LP from Python 2 to Python 3. User documentation for the original version can be found here [pdf](https://github.com/born-physical-studied-digitally/SKATE3_2/blob/main/docs/SKATE%20User's%20Manual%20v1.0.pdf). 
+SKATE3 updates the orignal SKATE software developed by Retriever Technology, LP from Python 2 to Python 3. User documentation for the original version can be found here [[pdf](https://github.com/born-physical-studied-digitally/SKATE3_2/blob/main/docs/SKATE%20User's%20Manual%20v1.0.pdf)] [[html](https://skate3.readthedocs.io/en/latest/)]. 
 
 Current development is being funded by the National Science Foundation, award [#2410335](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2410335) as part of  the [Born Physical, Studied Digitally](https://studieddigitally.org/) project.
 
